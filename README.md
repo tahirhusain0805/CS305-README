@@ -1,10 +1,10 @@
 # Notes App
 A simple notes app that lets you create, edit, and save your notes.
 ## Features
-- Create and edit notes
-- Save notes for later
-- Simple and easy-to-use interface
+- Full CRUD functionality for notes
 - Autosaving
+- Persistent note storage with PostgreSQL
+- Simple and easy-to-use interface
 ## Technologies
 - React
 - Spring Boot
