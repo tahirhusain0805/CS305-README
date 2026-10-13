@@ -121,6 +121,7 @@ Ensure you have the following downloaded:
    #Windows CMD
    set DB_URL="yourdatabaseurl.com"
    ```
+   **Note:** These commands will only last during your current terminal session. To avoid repetition, you can add them to your local environment or directly configure them in your IDE's Run Configuration.
 3. Create a new terminal, navigate to the project root, and set up the frontend by navigating to:
    ```bash
    cd CS305-README/frontend
