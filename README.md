@@ -1,4 +1,9 @@
 # NotesWorthy
+A lightweight notes app designed for those seeking fast creation and quick updates of their important thoughts.
+
+It seems that everyday, text editors appear to get bulkier and more complicated to use. **NotesWorthy** attempts to solve this by stripping back all of the clutter and unnecessary features and focusing on the notes themselves. It features a simple, easy to navigate UI where there's no need for the user to sit and learn what each button does. Alongside a simple user experience, the application also features all CRUD (create, read, update, and delete) functionality as well. Plus, with debounced saving, your notes will save and persist in a database as soon as you stop typing . The application is built using a React frontend, a Spring Boot backend, and a PostgreSQL database. In order to use, the user should have a PostgreSQL database set up in the format mentioned later in this document. 
+
+
 
 ## API Reference
 All requests use the base URL: "http://localhost:8080"
