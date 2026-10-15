@@ -152,6 +152,12 @@ All of your data and notes will persist even after closing the application thank
 ## API Reference
 All requests use the base URL: "http://localhost:8080"
 
+```python
+ #Maybe you can include one of these methods used here, and not just what they return?
+     
+   ```
+
+
 ### GET methods
 1. Retrieve All Notes
    * **URL:** "/notes"
