@@ -29,7 +29,7 @@ Ensure you have the following downloaded:
     ```CREATE DATABASE your_database_name```
   * To verify, you can type ```\l``` to list the databases and ensure it's there. Then, you can type ```\q``` to exit.
 The username and password you used above will be what you need to set in the steps below. The URL you will need should follow the format: ```jdbc:postgresql://localhost:5432/your_database_name```
-
+    "Your README is awesome!!! It includes everything a user might need and every detail in installing the application. However, I think adding an example of what would a successfully installation look like will help beginner users"
 
 
 ### Step-by-Step Instructions
