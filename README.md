@@ -154,6 +154,7 @@ All requests use the base URL: "http://localhost:8080"
 
 ### GET methods
 1. Retrieve All Notes
+   * Signature: ```public ResponseEntity<List<NoteResponseDTO>> getAllNotes()```
    * **URL:** "/notes"
    * Retrieves all stored notes currently in the database.
    * Returns JSON of all notes as:
@@ -175,6 +176,7 @@ All requests use the base URL: "http://localhost:8080"
      ```
      * Returns an empty array if no notes exist
 2. Retrieve a Single Note
+   * Signature: ```public ResponseEntity<NoteResponseDTO> getNoteById(@PathVariable Long id)```
    * **URL:** "/notes/:id"
    * Retrieves a single note using its ID.
    * Returns JSON of selected note as:
@@ -190,6 +192,7 @@ All requests use the base URL: "http://localhost:8080"
 
 ### POST Method
 1. Create a New Note
+   * Signature: ```public ResponseEntity<NoteResponseDTO> createNote(@Valid @RequestBody NotePostRequestDTO postRequest)```
    * **URL:** "/notes"
    * Creates a new note given a name for the note. Accepts JSON format as:
      ```json
@@ -209,6 +212,7 @@ All requests use the base URL: "http://localhost:8080"
      * Raises ```400 Bad Request``` if no name is provided.
 ### PUT Method
   1. Update an Existing Note
+     * Signature: ```public ResponseEntity<NoteResponseDTO> updateNote(@PathVariable Long id, @Valid @RequestBody NotePutRequestDTO putRequest)```
      * **URL:** "/notes/:id"
      * Given a note's ID, it updates the name and/or text body of the note. Accepts JSON format as:
        ```json
@@ -229,6 +233,7 @@ All requests use the base URL: "http://localhost:8080"
      * Raises ```405 Method Not Allowed``` if the desired note ID doesn't exist.
 ### DELETE Method
 1. Delete an Existing Note
+   * Signature: ```public ResponseEntity<Void> deleteNote(@PathVariable Long id)```
    * **URL:** "/notes/:id"
    * Given a note's ID, delete it from the database. No JSON is required, simply supply the ID to the URL.
    * Does not return JSON, but should return ```204 No Content```.
