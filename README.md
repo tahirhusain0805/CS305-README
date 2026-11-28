@@ -18,9 +18,13 @@ Follow these steps to set up the application locally on your machine
 ### Dependencies
 Ensure you have the following downloaded:
 * Java 21+. Download instructions can be found [here](https://docs.oracle.com/en/java/javase/27/install/overview-jdk-installation.html). To check your version, open your terminal and type `java -version`
+  
 * Node.js 22.x+. Download instructions can be found [here](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#using-a-node-installer-to-install-nodejs-and-npm). To check your version, open your terminal and type `node -v`
+  
 * npm 10.x+. If you don't have npm, it should come bundled with the download of Node.js, so you can use the instructions above. To check your version, open your terminal and type `npm -v`
+  
 * Maven 3.9+. Download instructions can be found [here](https://maven.apache.org/install.html). To check your version, open your terminal and type `mvn -version`
+  
 * PostgreSQL 18+. You can find and download the correct version [here](https://www.postgresql.org/download/). To check your version, open your terminal and type `psql --version`. **IMPORTANT:** The application uses PostgreSQL to store notes, so before moving on to the next steps, create a PostgreSQL database and ensure you have the URL, username, and password associated with it. The schema is handled by Hibernate which uses the backend entity class, so you do not need to create some specific database or table. The backend will attempt to create or update the necessary tables automatically when it starts given your database credentials, so you just need those to continue. To create a database the steps are:
   * Open your terminal and login as the default ```postgres``` user:
     ```psql -U postgres```
@@ -28,6 +32,7 @@ Ensure you have the following downloaded:
   * Once you see the ```postgres=#``` prompt run:
     ```CREATE DATABASE your_database_name```
   * To verify, you can type ```\l``` to list the databases and ensure it's there. Then, you can type ```\q``` to exit.
+    
 The username and password you used above will be what you need to set in the steps below. The URL you will need should follow the format: ```jdbc:postgresql://localhost:5432/your_database_name```
 
 
